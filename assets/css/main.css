@@ -1,0 +1,290 @@
+:root {
+  --main-color : #186bd8 ;
+  --body-color :#f5f5f5;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--body-color);
+}
+
+li {
+  list-style: none;
+}
+
+.title h2 {
+  text-decoration: none;
+  font-size: 3rem;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.title::before {
+  content: "";
+  height: .3125rem;
+  background-color: var(--main-color);
+  position: absolute;
+  width: 3%;
+  bottom: -12px;
+  transform: translate(-50% , -50%);
+}
+
+.header {
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6) , rgba(0, 0, 0, 0.6)) , url(../images/hero-bg.jpg);
+}
+
+h1 {
+  font-size: 3.25rem;
+}
+
+
+/* navbar start */
+.navbar {
+  background-color: rgba(0, 0, 0, 0.9) ;
+  color: white;
+}
+
+.navbar a {
+  color: white ;
+  transition: all 0.7s;
+}
+
+.navbar a:hover {
+  color: white;
+}
+
+.navbar-nav .nav-link.active {
+  color: white ;
+  transition: all 0.7s;
+}
+
+.dropdown-menu a {
+  color: grey;
+}
+
+.navbar-nav .nav-item::after {
+  content: "";
+  width: 0%;
+  height: 2px;
+  transition: all 0.8s;
+  background-color: white;
+  position: absolute;
+}
+
+.navbar-nav .nav-item:hover:after {
+  width: 100%;
+}
+/* navbar end */
+
+
+/* about-me-section start */
+.about-me h3::before {
+  content: "";
+  width: 100px;
+  height: 4px;
+  position: absolute;
+  background-color: var(--main-color);
+  bottom: -10px;
+}
+
+.about-me-section {
+  line-height: 26px;
+}
+/* about-me-section end */
+
+
+/* Services section start */
+.services i {
+  box-shadow: 0 0 0 9px #0078ff;
+  transition: all 0.5s ease;
+  text-align: center;
+  font-size: 30px;
+  height: 100px;
+  width: 100px;
+  margin: auto;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+} 
+
+.services i:hover {
+  background-color: var(--main-color);
+  box-shadow: 0 0 0 9px #67adfd;
+  color: white;
+
+}
+/* Services section end */
+
+
+/* between section start */
+.between {
+  background-image: linear-gradient(rgba(43, 126, 220 ,0.8) , rgba(43, 126, 220 ,0.8) ) , url(../images/counters-bg.jpg);
+  background-position: center;
+  background-size: cover;
+  padding: 6.25rem;
+}
+
+.icon_between {
+  box-shadow: 0 0 0 11px #cde1f8;
+  transition: all 0.5s ease;
+  text-align: center;
+  font-size: 30px;
+  height: 60px;
+  width: 60px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+  border-radius: 50px;
+}
+/* between section end */
+
+
+/* portfolio section start */
+
+.portfolio span {
+  color: var(--main-color);
+}
+
+.portfolio img {
+  transition: all 0.6s;
+}
+.portfolio img:hover {
+  scale: 1.13;
+}
+
+.portfolio .card {
+  overflow: hidden;
+}
+.portfolio a {
+  position: absolute;
+  top: 30%;
+  right: 18px;
+  font-size: 2.5rem;
+}
+/* portfolio section end */
+
+
+/* between2 section start */
+.slider {
+  background-size: cover;
+  background-position: center;
+  background-image: linear-gradient(rgba(43, 126, 220 ,0.8) , rgba(43, 126, 220 ,0.8) ) , url(../images/overlay-bg.jpg);
+}
+
+.carousel-item img {
+  width: 100px;
+  height: 100px;
+}
+
+.carousel-indicators [data-bs-target] {
+  border-radius: 50%;
+  width: 15px;
+  height: 15px;
+}
+
+/* between2 section end */
+
+
+/* blog section start */
+.blog small img {
+  height: 35px;
+}
+.blog small {
+  right: 18px;
+  bottom: 15px;
+}
+
+.blog a {
+  color: #1e1e1e;
+  text-decoration: none;
+  transition: all 0.5s ease-in-out;
+  font-size: 1.25rem;
+}
+
+.blog a:hover {
+  color: #0078ff;
+  text-decoration: none;
+  transition: all 0.5s ease-in-out;
+  cursor: pointer;
+}
+
+/* blog section end */
+
+/*  contact section start */
+
+.contact {
+  background-image: linear-gradient(rgba(43, 126, 220 ,0.8) , rgba(43, 126, 220 ,0.8) ) , url(../images/overlay-bg.jpg);
+  position: static;
+  background-position: center;
+  background-size: cover;
+  height: 80vh;
+}
+
+.contact .text {
+  font-size: 3rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  position: relative;
+  margin-bottom: 34px;
+}
+
+.contact .text::before {
+  content: "";
+  height: .1875rem;
+  background-color: var(--main-color);
+  position: absolute;
+  width: 15%;
+  bottom: -11px;
+  left: 0;
+}
+
+.contact .list-ico i {
+  color: var(--main-color);
+}
+
+.contact .content p {
+  font-size: 1.25rem;
+}
+
+.contact .d-flex li a {
+  box-shadow: 0 0 0 3px var(--main-color);
+  transition: all 0.5s ease;
+  text-align: center;
+  font-size: 20px;
+  height: 40px;
+  width: 40px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+  border-radius: 50px;
+  color: black;
+  margin-right: 5px;
+}
+
+.contact .d-flex li a:hover {
+  background-color: var(--main-color);
+  box-shadow: 0 0 0 3px #67adfd;
+  color: white;
+
+}
+
+/*  contact section end */
+
+/* footer section start */
+footer {
+  background-color: var(--main-color);
+  color: white;
+}
+
+footer .container {
+height: 10vh;
+}
+/* footer section end */
